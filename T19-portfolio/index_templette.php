@@ -68,11 +68,7 @@
                         </p>
                         <br>
                         <p class="para"><?= htmlspecialchars($projet['technologies']) ?></p>
-                        <?php if ($projet['statut'] === "en cours"): ?>
-                            <img src="images/en cours.jpg" alt="Projet en cours" class="zom">
-                        <?php else: ?>
-                            <img src="images/terminer.jpg" alt="Projet terminer" class="zom">
-                        <?php endif; ?>
+                        <?= get_projets_status($projet)?>
                     </div>
                 <?php endforeach; ?>
             </div>
